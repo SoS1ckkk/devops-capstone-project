@@ -1,1 +1,1 @@
-# devops-capstone-project
+# Nama Proyek: Aplikasi CI/CD Otomatis
